@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src/main/java"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="lib" path="lib/javafx/javafx-base-25.0.5-linux.jar"/>
+	<classpathentry kind="lib" path="lib/javafx/javafx-graphics-25.0.5-linux.jar"/>
+	<classpathentry kind="lib" path="lib/javafx/javafx-controls-25.0.5-linux.jar"/>
+	<classpathentry kind="lib" path="lib/sqlite-jdbc-3.55.0.0.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
